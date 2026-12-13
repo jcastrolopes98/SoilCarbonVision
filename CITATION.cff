@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use SoilCarbonVision in your research, please cite this dataset."
+title: "SoilCarbonVision (SCV): A Multiscale and Multiseasonal Earth Observation Dataset for Soil Organic Carbon Prediction"
+type: dataset
+authors:
+  - family-names: "Castro Lopes"
+    given-names: "Júlio"
+  - family-names: "Oliveira"
+    given-names: "José Luís"
+  - family-names: "Lopes"
+    given-names: "Rui Pedro"
+version: "1.0"
+doi: "10.5281/zenodo.25127988"
+abstract: "A multimodal, multiscale and multiseasonal dataset for soil organic carbon prediction integrating laboratory soil measurements, Landsat imagery and topographic information."
+keywords:
+  - soil organic carbon
+  - Earth observation
+  - remote sensing
+  - Landsat
+  - machine learning
+  - multiscale
+  - multiseasonal
+  - digital soil mapping
+license: ODbL-1.0
