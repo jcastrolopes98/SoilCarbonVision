@@ -90,6 +90,66 @@ SoilCarbonVision/
 The original OSSL CSV file is required only when reproducing
 the soil preprocessing and horizon mapping stages.
 
+## Download and Setup
+
+Download the dataset from Zenodo:
+
+https://doi.org/10.5281/zenodo.25127988
+
+The dataset is distributed as separate ZIP archives for each
+patch size. Users may download one or more spatial scales
+depending on their research requirements.
+
+| Archive | Patch size | Download size |
+|---|---|---:|
+| SOC_TFRecords_9.zip | 9 x 9 | 83.64 MB |
+| SOC_TFRecords_17.zip | 17 x 17 | 257.19 MB |
+| SOC_TFRecords_33.zip | 33 x 33 | 926.83 MB |
+| SOC_TFRecords_49.zip | 49 x 49 | 1.88 GB |
+| SOC_TFRecords_73.zip | 73 x 73 | 3.86 GB |
+
+Download the soil measurement tables alongside the selected
+imagery archives.
+
+From the root of the repository, create the required
+directories:
+
+```bash
+mkdir -p dataset/imagery dataset/generated
+```
+
+Extract each downloaded imagery archive into
+`dataset/imagery/`. The archives already contain their
+corresponding `SOC_TFRecords_*` directories.
+
+For example, assuming the archive is in your Downloads folder:
+
+```bash
+unzip ~/Downloads/SOC_TFRecords_73.zip -d dataset/imagery/
+```
+
+Place the following CSV files in `dataset/generated/`:
+
+- `df_all_measurements.csv`
+- `df_all_measurements_with_horizons.csv`
+
+The second table includes the original soil horizon
+designations and is recommended for general dataset usage.
+
+For users interested in reproducing the image extraction
+workflow, extract `seasonal_points.zip` into
+`dataset/generated/`:
+
+```bash
+unzip ~/Downloads/seasonal_points.zip -d dataset/generated/
+```
+
+The seasonal acquisition requests and original OSSL CSV
+are not required to run the visualisation example.
+
+Once the files are organised, proceed with the installation
+instructions below.
+
 ## Installation
 
 The reference environment was tested using Python 3.11.18.

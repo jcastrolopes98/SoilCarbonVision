@@ -57,3 +57,72 @@ in accordance with the applicable license conditions.
 
 The source code and Jupyter notebooks are licensed separately.
 See the licensing section of README.md.
+
+## Data Sources and References
+
+### Open Soil Spectral Library
+
+Safanelli et al. (2025). Open Soil Spectral Library (OSSL):
+Building reproducible soil calibration models through open
+development and community engagement. PLOS ONE, 20(1),
+e0296545.
+
+https://doi.org/10.1371/journal.pone.0296545
+
+Original dataset (OSSL v1.2):
+
+https://doi.org/10.5281/zenodo.7599269
+
+### KSSL.SSL
+
+USDA Natural Resources Conservation Service (NRCS),
+National Cooperative Soil Survey (NCSS),
+Kellogg Soil Survey Laboratory (KSSL).
+
+NCSS Soil Characterization Database:
+
+https://ncsslabdatamart.sc.egov.usda.gov/
+
+### ICRAF.ISRIC
+
+World Agroforestry Centre (ICRAF) and International Soil
+Reference and Information Centre (ISRIC).
+
+ICRAF-ISRIC Soil Spectral Library:
+
+https://www.landscapealliance.org/knowledge/dataset/MFHA9C/
+
+### AFSIS1.SSL
+
+Africa Soil Information Service (AfSIS), Phase I (2009-2013).
+
+Africa Soil Information Service Soil Chemistry:
+
+https://registry.opendata.aws/afsis/
+
+The AfSIS project was funded by the Bill & Melinda Gates
+Foundation.
+
+### SCHIEDUNG.SSL
+
+Schiedung, M., Bellè, S.-L., Malhotra, A., and Abiven, S.
+(2022). Organic carbon stocks, quality and prediction in
+permafrost-affected forest soils in North Canada.
+CATENA, 213, 106194.
+
+https://doi.org/10.1016/j.catena.2022.106194
+
+### Satellite Imagery
+
+U.S. Geological Survey. Landsat Collection 2 Level-2
+Science Products.
+
+https://www.usgs.gov/landsat-missions/landsat-collection-2-level-2-science-products
+
+### Elevation Data
+
+NASA JPL. NASA Shuttle Radar Topography Mission Global
+1 arc second, Version 003.
+
+https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003
+
