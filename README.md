@@ -14,6 +14,11 @@ scales and seasonal acquisition periods, enabling researchers
 to investigate the role of spatial context, seasonal
 variability and soil depth in SOC prediction.
 
+![SoilCarbonVision overview](figures/soilcarbonvision_overview.png)
+
+*Conceptual overview of SoilCarbonVision and its intended
+use for soil organic carbon estimation.*
+
 ## Dataset Overview
 
 - 92,933 satellite image patches.
@@ -46,6 +51,15 @@ variability and soil depth in SOC prediction.
 | 49 x 49 | 1,260 | 16,403 | 145 |
 | 73 x 73 | 940 | 16,265 | 145 |
 | **Total** | **9,845** | **82,360** | **728** |
+
+### Representative Multimodal Inputs
+
+![Representative SoilCarbonVision patches](figures/soilcarbonvision_examples.png)
+
+*Examples of 49 x 49 pixel patches from Canada, Mozambique
+and Peru, illustrating true-colour RGB composites,
+near-infrared false-colour composites, surface temperature
+and terrain slope.*
 
 ## Dataset Availability
 
